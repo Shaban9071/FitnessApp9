@@ -1,0 +1,85 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assest/fonts/DMSans-Medium.ttf",
+      "sha1": "65cb79753017741ff95b1ecd1689d56e96e2edbd"
+    },
+    {
+      "path": "src/assest/fonts/KulimPark-LightItalic.ttf",
+      "sha1": "37e1b371675a750edc9bd02709890cf07430dc89"
+    },
+    {
+      "path": "src/assest/fonts/Lato-Black.ttf",
+      "sha1": "a001eb827743636e04f8efa7d4aeedf0541c46ac"
+    },
+    {
+      "path": "src/assest/fonts/Lato-Bold.ttf",
+      "sha1": "542498221d97bee5bdbccf86ee8890bf8e8005c9"
+    },
+    {
+      "path": "src/assest/fonts/Lato-Regular.ttf",
+      "sha1": "e923c72eda5e50a87e18ff5c71e9ef4b3b6455a3"
+    },
+    {
+      "path": "src/assest/fonts/LeagueSpartan-Light.ttf",
+      "sha1": "a3b4e8f99f7839a3544db8911701b18b970c19cf"
+    },
+    {
+      "path": "src/assest/fonts/LeagueSpartan-Regular.ttf",
+      "sha1": "da5d949145fd9576e1049f3b968a64e20a090d44"
+    },
+    {
+      "path": "src/assest/fonts/Montserrat-Bold.ttf",
+      "sha1": "c7d907722af4fb845ab97d515bb414f29651f000"
+    },
+    {
+      "path": "src/assest/fonts/Poppins-Bold.ttf",
+      "sha1": "875cf0cecd647bcf22e79d633d868c1b1ec98dfa"
+    },
+    {
+      "path": "src/assest/fonts/Poppins-Light.ttf",
+      "sha1": "e247a92158e112f8bf7b638c8d95381d66b00dbb"
+    },
+    {
+      "path": "src/assest/fonts/Poppins-LightItalic.ttf",
+      "sha1": "f76102b361e705751a83b7b22fe954daf1f27dd4"
+    },
+    {
+      "path": "src/assest/fonts/Poppins-Medium.ttf",
+      "sha1": "283f21b44efbdbf276ba802be2d949a36bbc4233"
+    },
+    {
+      "path": "src/assest/fonts/Poppins-Regular.ttf",
+      "sha1": "fdd3002e7d814ee47c1c1b8487c72c6bbb3a2d00"
+    },
+    {
+      "path": "src/assest/fonts/Poppins-SemiBold.ttf",
+      "sha1": "8a4ace9392d06bcb7f8ea2f5169b07e4c383a90d"
+    },
+    {
+      "path": "src/assest/fonts/RedHatDisplay-Black.ttf",
+      "sha1": "12288367e71738d717e07a9e893d61f95275847a"
+    },
+    {
+      "path": "src/assest/fonts/RedHatDisplay-Bold.ttf",
+      "sha1": "ee2840aba1ce4aba9ce6d17ebc061e3b2e3e85af"
+    },
+    {
+      "path": "src/assest/fonts/RedHatDisplay-ExtraBold.ttf",
+      "sha1": "18422726398a748f7745ce9c60d72b0cdd4c66b5"
+    },
+    {
+      "path": "src/assest/fonts/RedHatDisplay-Medium.ttf",
+      "sha1": "95789df2bed1bbee3b1fe7bbb1292421475de841"
+    },
+    {
+      "path": "src/assest/fonts/RedHatDisplay-Regular.ttf",
+      "sha1": "62eb31c0a702457d169f576fa2fd89a099c2d70e"
+    },
+    {
+      "path": "src/assest/fonts/Roboto-Regular.ttf",
+      "sha1": "3bff51436aa7eb995d84cfc592cc63e1316bb400"
+    }
+  ]
+}
